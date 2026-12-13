@@ -1,0 +1,4 @@
+/build/
+/dist/
+/app.local.mk
+__pycache__/
